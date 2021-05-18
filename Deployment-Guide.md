@@ -49,7 +49,7 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
     Login with same account and -> Click **Create**  
     [[/images/Guide2.4.jpg]]  
       
-    Go back to previous tab and refresh. Both Teams connections are now populated.
+    Go back to previous tab and refresh. Both Teams connections are now populated.  
     [[/images/Guide2.5.jpg]]  
   
   
@@ -57,7 +57,7 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
 
     It now should look something like this in the new tab:  
     [[/images/Guide2.6.jpg]]  
-
+  
     Back to original tab and refresh again -> **Import**  
     [[/images/Guide2.7.jpg]]  
 

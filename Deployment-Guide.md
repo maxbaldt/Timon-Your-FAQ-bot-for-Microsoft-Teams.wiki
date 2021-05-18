@@ -9,7 +9,7 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
 
 ## Create the foundation for your Timon in Teams
 
-1. Create or use an existing Team you want to associate with Timon (your bot), add users, make them team owners if they are to edit/improve Timon going forward. 
+1. Create or use an existing Team you want to associate with Timon (your bot), add users, make them team owners if they are to edit/improve Timon going forward.   
 
 💡If you're creating a new team, create two new channels while you’re at it. They’ll be used later in this guide. See suggestion:  
 [[/images/Guide1.1.jpg]]  

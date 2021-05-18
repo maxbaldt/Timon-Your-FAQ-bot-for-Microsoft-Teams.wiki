@@ -139,4 +139,35 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
     *Please Note! You can't chat with yourself, so the button won’t work for you!*   
     *Otherwise, the button opens a 1:1 chat with the person who submitted the question.*  
 
-💡 Feel free to write “share feedback” if you wish to test the feedback flow as well (I would).
+💡 Feel free to write “share feedback” if you wish to test the feedback flow as well (I would).  
+  
+## Connect Timon (your bot) to a Teams App so you can test and share it in Teams!
+  
+1.	Sharing is caring. Locate your ID. Click **Publish** -> **Share the bot** -> **Submit for admin approval.** (Relax! Nothing is sent at the first click 😉)  
+    [[/images/Guide4.1.jpg]]  
+    💡 *Sure, you could click **Open the bot** to quickly try Timon in Teams for yourself. But it’s not the full Teams app experience. Trust the guide. Keep going. You got this far, right 😊?*
+      
+2.	**Scroll down** to locate your unique ID (Called App ID in the PVA UI). Copy it.  
+    [[/images/Guide4.2.jpg]]  
+      
+3.	If you already have the [Adoption Hub](https://aka.ms/TheAdoptionHub) or your own home app, use that Teams app.
+    *"What are you talking about?" – Well, some organizations have existing apps they are adding Timon into.* **Skip this step if just deploying Timon.**
+      
+4.	Download your empty premade Teams App for Timon 🔽 here 🔽 
+    (Yes, another zip-file. But pretty sweet not having to do one from scratch…😉)  
+      
+5. 	Search for and open **App Studio** in Teams -> Import the zip-file  
+    [[/images/Guide4.3.jpg]]  
+  
+  
+The manifest is a Teams app (zip file) that you upload as a custom app in Teams or easily edit in the [Teams "App Studio"](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/build-and-test/app-studio-overview). This means, for example, that you can test the app only for you or selected colleagues. You can also add additional [tabs](https://docs.microsoft.com/en-us/microsoftteams/platform/tabs/what-are-tabs) (web content) to your Timon with App Studio, if you like.
+
+*Note that you need [admin permission to upload custom apps in Teams](https://docs.microsoft.com/en-us/microsoftteams/teams-custom-app-policies-and-settings#user-custom-app-policy) and access to “App Studio” in Teams.*  
+  
+You can [upload a custom app in Teams](https://docs.microsoft.com/en-us/microsoftteams/upload-custom-apps) to try for yourself, but again… Sharing is caring.  
+  
+When testing is over, you (Teams Admin or Global Admin) will upload the [Manifest (Teams App zip file) in the Teams Admin Center](https://docs.microsoft.com/en-us/microsoftteams/upload-custom-apps), and [pin Timon in the left menu for everyone in your organization](https://docs.microsoft.com/en-us/microsoftteams/upload-custom-apps#pin-and-install-the-app-for-users-to-discover) (or some) using policies.  
+Really neat and recommended way to give all colleagues someone to ask their Teams questions to, while taking the pressure of internal resources! 
+
+
+6.	Well done getting this far! (Impressive, you completed step 5 just by reading it!)  

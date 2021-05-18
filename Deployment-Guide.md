@@ -160,14 +160,14 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
     [[/images/Guide4.3.jpg]]  
   
   
-The manifest is a Teams app (zip file) that you upload as a custom app in Teams or easily edit in the [Teams "App Studio"](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/build-and-test/app-studio-overview). This means, for example, that you can test the app only for you or selected colleagues. You can also add additional [tabs](https://docs.microsoft.com/en-us/microsoftteams/platform/tabs/what-are-tabs) (web content) to your Timon with App Studio, if you like.
+    The manifest is a Teams app (zip file) that you upload as a custom app in Teams or easily edit in the [Teams "App Studio"](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/build-and-test/app-studio-overview). This means, for example, that you can test the app only for you or selected colleagues. You can also add additional [tabs](https://docs.microsoft.com/en-us/microsoftteams/platform/tabs/what-are-tabs) (web content) to your Timon with App Studio, if you like.
 
-*Note that you need [admin permission to upload custom apps in Teams](https://docs.microsoft.com/en-us/microsoftteams/teams-custom-app-policies-and-settings#user-custom-app-policy) and access to “App Studio” in Teams.*  
+    *Note that you need [admin permission to upload custom apps in Teams](https://docs.microsoft.com/en-us/microsoftteams/teams-custom-app-policies-and-settings#user-custom-app-policy) and access to “App Studio” in Teams.*  
   
-You can [upload a custom app in Teams](https://docs.microsoft.com/en-us/microsoftteams/upload-custom-apps) to try for yourself, but again… Sharing is caring.  
+    You can [upload a custom app in Teams](https://docs.microsoft.com/en-us/microsoftteams/upload-custom-apps) to try for yourself, but again… Sharing is caring.  
   
-When testing is over, you (Teams Admin or Global Admin) will upload the [Manifest (Teams App zip file) in the Teams Admin Center](https://docs.microsoft.com/en-us/microsoftteams/upload-custom-apps), and [pin Timon in the left menu for everyone in your organization](https://docs.microsoft.com/en-us/microsoftteams/upload-custom-apps#pin-and-install-the-app-for-users-to-discover) (or some) using policies.  
-Really neat and recommended way to give all colleagues someone to ask their Teams questions to, while taking the pressure of internal resources! 
+    When testing is over, you (Teams Admin or Global Admin) will upload the [Manifest (Teams App zip file) in the Teams Admin Center](https://docs.microsoft.com/en-us/microsoftteams/upload-custom-apps), and [pin Timon in the left menu for everyone in your organization](https://docs.microsoft.com/en-us/microsoftteams/upload-custom-apps#pin-and-install-the-app-for-users-to-discover) (or some) using policies.  
+    Really neat and recommended way to give all colleagues someone to ask their Teams questions to, while taking the pressure of internal resources! 
 
 
 6.	Well done getting this far! (Impressive, you completed step 5 just by reading it!)  

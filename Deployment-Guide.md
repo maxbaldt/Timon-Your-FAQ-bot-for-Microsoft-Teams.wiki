@@ -61,3 +61,12 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
     Back to original tab and refresh again -> **Import**  
     [[/images/Guide2.7.jpg]]  
 
+    ### Well done! You’re flying!
+
+3.	The environment is now created, and it **can** take between **3-35 minutes** for the solution (Timon) to import! *Please enjoy the tiny notification and give yourself a microbreak* ☕  
+    [[/images/Guide2.8.jpg]]  
+  
+    You’re ready to move on when it looks something like this:  
+    [[/images/Guide2.9.jpg]]  
+      
+    Gotta love those random import times. Life would be so predictable otherwise, right? 😉  

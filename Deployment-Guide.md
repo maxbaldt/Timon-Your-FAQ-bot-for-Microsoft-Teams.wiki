@@ -101,3 +101,17 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
       
 6.	Repeat steps 1-6 for the flow “Send user feedback to a Teams channel”.  
     [[/images/Guide2.16.jpg]]  
+  
+
+### Publish to the Team Environment (and then the fun begins!)
+
+1.	Go to Teams -> Power Virtual Agents -> Chatbots -> Choose Timon from your team.  
+    [[/images/Guide2.17.jpg]]  
+
+2.	Optional beauty. Click **Manage** -> **Details** -> Change icon from default -> **Save**.  
+    [[/images/Guide2.18.jpg]]  
+    NOTE❗ Want to use Timon's icon? You can if you write in the bot's long description that the “icon was designed by [vectorpouch | Freepik](https://www.freepik.com/vectorpouch)”, as described in the image’s license.  
+    [Read image license](https://1drv.ms/t/s!ArJvqrjmUrDWh7EcnLdBa8EIBCOaYQ?e=Jdwgfo) - then click here to: [download Timon as png icon 192x192 (29 Kb)](https://1drv.ms/u/s!ArJvqrjmUrDWh7NX7yQYb554UXdt7A?e=Zt6onn)  
+  
+3.	Time to publish! – Go to **Publish** and **Publish** your Timon for the first time.  
+    [[/images/Guide2.19.jpg]]  

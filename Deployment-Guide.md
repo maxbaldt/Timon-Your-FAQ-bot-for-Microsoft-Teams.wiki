@@ -12,9 +12,9 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
 1. Create or use an existing Team you want to associate with Timon (your bot), add users, make them team owners if they are to edit/improve Timon going forward. 
 
 💡If you're creating a new team, create two new channels while you’re at it. They’ll be used later in this guide. See suggestion:  
-[[/images/Guide1.1.jpg]]
+[[/images/Guide1.1.jpg]]  
 Create a regular team. If using Teams for Education, a “Class team” won’t work.
 
-2. 	Search for the *Power Virtual Agents* app in Teams. If you already have it, open it.
+2. 	Search for the **Power Virtual Agents** app in Teams. If you already have it, open it.
 
-3.	In *Power Virtual Agents*, select *Start now* -> and select the team to associate Timon with. In this guide, the team "Timon’s Support Team" was selected. 
+3.	In **Power Virtual Agents**, select **Start now** -> and select the team to associate Timon with. In this guide, the team "Timon’s Support Team" was selected. 

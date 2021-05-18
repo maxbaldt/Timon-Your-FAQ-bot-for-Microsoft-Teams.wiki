@@ -20,3 +20,7 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
 3.	In **Power Virtual Agents**, select **Start now** -> and select the team to associate Timon with. In this guide, the team "Timon’s Support Team" was selected. 
 
     💡 The chosen team does not limit your bot. The goal is to let everyone access Timon after this guide. Everything will make sense as you follow the guide (hopefully) 😉
+    [[/images/Guide1.2.jpg]]  
+
+ 4.	Type a name ("Empty bot” for example – this bot will not be used as you’re importing Timon. Just needed to open the environment). Select **English** as the language! 
+    *Just retry in case of an error. PVA can be too fast for itself on first launch* 😉

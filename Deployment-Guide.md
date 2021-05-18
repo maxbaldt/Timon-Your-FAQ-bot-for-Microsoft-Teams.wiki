@@ -28,9 +28,9 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
 ## Import Timon to your environment
 ### Find and access your new environment in a browser
 
-1.	Open [flow.microsoft.com(https://flow.microsoft.com)] (Power Automate)
-2.	Select environments in the upper right corner and click on the bot environment you just created (same name as the chosen Team). 
-    *Hit F5 if your new environment won’t show* 😊. 
+1.	Open [flow.microsoft.com](https://flow.microsoft.com) (Power Automate)
+2.	Select environments in the upper right corner and click on the bot environment you just created (same name as the chosen Team).   
+    *Hit F5 if your new environment won’t show* 😊.  
      [[/images/Guide2.1.jpg]]  
 
 

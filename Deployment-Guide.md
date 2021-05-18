@@ -127,3 +127,16 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
     Test **"Notify a Teams channel about user questions"** by asking to "talk to a real person" (multiple ways of triggering this, this is just one example)  
     Try sending a question to internal experts.  
     [[/images/Guide3.2.jpg]]  
+      
+    Be a good user and follow Timon’s guidance.  
+    [[/images/Guide3.3.jpg]]  
+      
+3.	Now, go to the Team you connected to the flow for user questions.  
+    [[/images/Guide3.4.jpg]]  
+      
+4.	You should see an adaptive card with your question:  
+    [[/images/Guide3.5.jpg]]  
+    *Please Note! You can't chat with yourself, so the button won’t work for you!*   
+    *Otherwise, the button opens a 1:1 chat with the person who submitted the question.*  
+
+💡 Feel free to write “share feedback” if you wish to test the feedback flow as well (I would).

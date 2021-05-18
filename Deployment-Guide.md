@@ -86,3 +86,18 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
 3.	Select **Edit** in the upper left. 
     [[/images/Guide2.12.jpg]]  
 
+4.	To fix the connections, select a new connection and the appropriate option.  
+    In the Teams box, select the team and channel where you want user questions directed to internal experts (sent via Timon).  
+      
+    Remove pre-filled values (click the X).  
+    [[/images/Guide2.13.jpg]]  
+      
+    Select your team and channel for “internal experts” that Timon will forward to.  
+    [[/images/Guide2.14.jpg]]  
+      
+5.	**Save** and then return to the flow overview (upper left). If needed select **Turn on**.  
+    *If you see “Turn off” your flow is already on* 👍  
+    [[/images/Guide2.15.jpg]]  
+      
+6.	Repeat steps 1-6 for the flow “Send user feedback to a Teams channel”.  
+    [[/images/Guide2.16.jpg]]  

@@ -38,4 +38,9 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
 
 1.	Import Timon's zip file through **Solutions** -> **Import**. Select Browse. Find Timon's zip file. 
     [[/images/Guide2.2.jpg]]  
-    (A new environment’s name might not show yet under Environments. That’s ok. Just continue 😉) 
+    (A new environment’s name might not show yet under Environments. That’s ok. Just continue 😉)  
+
+2.	Select a connection -> **New Connection**, a new page opens. 
+    Sign in with the same account you used to create the bot (admin, service account or your own). This allows Timon to send questions to channels of your choice in Teams. *Keep in mind that individual employees can quit (the connections can be updated).* 
+    [[/images/Guide2.3.jpg]]  
+    Follow the on-screen prompts.

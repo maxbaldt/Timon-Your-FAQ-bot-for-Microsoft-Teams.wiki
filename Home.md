@@ -2,7 +2,9 @@ Welcome to the Timon-Your-FAQ-bot-for-Microsoft-Teams wiki!
 _ **Timon** _ _was born in 2021. Inspired by_ [_aka.ms/AdoptBot_](https://aka.ms/adoptbot)
 
 🐱‍👤 _Created by Erik Olsson –_ [_eriko@microsoft.com_](mailto:eriko@microsoft.com) _– Global Teams Ranger_🐱‍👤
+
 _supported by Patricia Zemer [_pzemer@microsoft.com_](mailto:pcemer@microsoft.com) _- Cloud Solution Architect_
+
 _and Max Baldt [_mabaldt@microsoft.com_](mailto:mabaldt@microsoft.com) _- Customer Success Manager_
 
 # Meet Timon

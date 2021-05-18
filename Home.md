@@ -15,7 +15,7 @@ And by doing all that, they can save you time and money while users learn Teams.
 
 # About Timon/Tima
 
-It has contributed to and leverages help, insights, and work from others like "Microsoft's Golden QnA pairs" and the AdoptBot-concept.  
+It has contributed to and leverages help, insights, and work from others like "Microsoft's Golden QnA pairs" and the [AdoptBot-concept](https://aka.ms/adoptbot).
 Links in most answers point to official evergreen Microsoft sources like support.office.com and docs.microsoft.com for the chosen language.  
 Timon and Tima add the following to the above work mentioned:  
 
@@ -29,8 +29,8 @@ Timon and Tima add the following to the above work mentioned:
 
 ❗These are NOT official Microsoft bots.  
 ❗Theres is NO SUPPORT included. You're on your own. Use the guide.  
-❗Again, refer to the guide for any and all specific help around Timon or Tima. 
-❗More languages may or may not become available. All will show on this page. 
+❗Again, refer to the guide for any and all specific help around Timon or Tima.  
+❗More languages may or may not become available. All will show on this page.  
 ❗Timon & Tima's icons are designed by vectorpouch |Freepik  
 ❗This work is supplied for FREE. You're NOT allowed to resell or repackage this in, or as part of, any commercial offer.  
   

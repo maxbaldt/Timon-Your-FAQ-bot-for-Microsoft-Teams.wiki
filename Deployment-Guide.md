@@ -110,9 +110,20 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
 
 2.	Optional beauty. Click **Manage** -> **Details** -> Change icon from default -> **Save**.  
     [[/images/Guide2.18.jpg]]  
-    NOTE❗ Want to use Timon's icon? You can if you write in the bot's long description that the  
+    *NOTE❗* Want to use Timon's icon? You can if you write in the bot's long description that the  
     “icon was designed by [vectorpouch | Freepik](https://www.freepik.com/vectorpouch)”, as described in the image’s license.  
     [Read image license](https://1drv.ms/t/s!ArJvqrjmUrDWh7EcnLdBa8EIBCOaYQ?e=Jdwgfo) - then click here to: [download Timon as png icon 192x192 (29 Kb)](https://1drv.ms/u/s!ArJvqrjmUrDWh7NX7yQYb554UXdt7A?e=Zt6onn)  
   
 3.	Time to publish! – Go to **Publish** and **Publish** your Timon for the first time.  
     [[/images/Guide2.19.jpg]]  
+  
+## Verify your progress and start talking to Timon (your bot)
+  
+1.	**Optional but fun**, so let’s do it! Hungry for progress? Say hi to your Timon (bot).  
+    [[/images/Guide3.1.jpg]]  
+
+      
+2.	Now is also a good time to test the flows you fixed earlier.
+    Test **"Notify a Teams channel about user questions"** by asking to "talk to a real person" (multiple ways of triggering this, this is just one example)  
+    Try sending a question to internal experts.  
+    [[/images/Guide3.2.jpg]]  

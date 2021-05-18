@@ -1,7 +1,16 @@
-# Timon answers user questions about Teams! 
+## Timon answers user questions about Teams! 
 If Timon doesn’t know the answer, users get help sending question/feedback to internal experts.  
 
 ❗ Note that this is not an officially supported template. All work is provided "as is" with the hope of joy and appreciation of the recipient. The Timon template comes without any support or warranties. Several reasons may result in you not being able to fully complete this guide; You may lack rights to create chat bots; your admin may have made settings that prevent the above, etc. This guide covers only Power Virtual Agents app in Teams, which is included in most M365-licenses (see [Cost Considerations(Known-limitations---cost-considerations.md)]). Needs to be enabled in Teams admin center. This is not to be confused with the Power Virtual Agents web app (a paid standalone license is required for your organization) where you need to be assigned the ability to use Power Virtual Agents through the Microsoft 365 admin center. Read more about the differences here. This work is being done with ❤ as well as the hope that it will help you and others further, resulting in many saved working days❗
 
-# Meet Timon
+## Meet Timon
+
+# Download Timon: [DOWNLOAD](https://somelink)
+
+## Create the foundation for your Timon in Teams
+
+Create or use an existing Team you want to associate with Timon (your bot), add users, make them team owners if they are to edit/improve Timon going forward. 
+
+💡If you're creating a new team, create two new channels while you’re at it. They’ll be used later in this guide. See suggestion:  
+[[/images/Guide1.1.jpg|Create a regular team. If using Teams for Education, a “Class team” won’t work.]]
 

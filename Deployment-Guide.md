@@ -22,7 +22,7 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
     💡 The chosen team does not limit your bot. The goal is to let everyone access Timon after this guide. Everything will make sense as you follow the guide (hopefully) 😉
     [[/images/Guide1.2.jpg]]  
 
- 4.	Type a name ("Empty bot” for example – this bot will not be used as you’re importing Timon. Just needed to open the environment). Select **English** as the language! 
+4.	Type a name ("Empty bot” for example – this bot will not be used as you’re importing Timon. Just needed to open the environment). Select **English** as the language! 
     *Just retry in case of an error. PVA can be too fast for itself on first launch* 😉
 
 ## Import Timon to your environment
@@ -61,7 +61,7 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
     Back to original tab and refresh again -> **Import**  
     [[/images/Guide2.7.jpg]]  
 
-    ### Well done! You’re flying!
+    #### Well done! You’re flying!
 
 3.	The environment is now created, and it **can** take between **3-35 minutes** for the solution (Timon) to import! *Please enjoy the tiny notification and give yourself a microbreak* ☕  
     [[/images/Guide2.8.jpg]]  
@@ -70,3 +70,19 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
     [[/images/Guide2.9.jpg]]  
       
     Gotta love those random import times. Life would be so predictable otherwise, right? 😉  
+
+### Fix your flows. Linking two flows to channels in Teams.
+  
+1.	Refresh the page once the solution has imported successfully. 
+    (**Solutions** -> Open **“Common Data Services Default Solution”**)  
+    [[/images/Guide2.10.jpg]]  
+2.	**Note:** *Your UI may look different here. That’s ok. It’s new and we still like you.*  
+    **Filter** display names by type **“Cloud flows”** and **select**:  
+    **"Notify a Teams channel about user questions"**  
+    [[/images/Guide2.11.jpg]]  
+    💡Start with that flow (1.). When you finish step 6 below, repeat the steps for the flow:  
+    **"Send user feedback to a Teams channel"** (2.).  
+  
+3.	Select **Edit** in the upper left. 
+    [[/images/Guide2.12.jpg]]  
+

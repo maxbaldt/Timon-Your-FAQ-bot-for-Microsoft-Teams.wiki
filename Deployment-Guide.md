@@ -206,7 +206,7 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
 ## Pin Timon to the left rail in Teams, for everyone! ##
   
 *NOTE: To be able to pin a newly uploaded "Custom app", you may need to be patient for about **24-48h** before it becomes possible in your tenant. You can try right away but may face an error message, indicating you can’t save the setup policy right now. You don't have to contact support. **Simply try again within 24-48h**.*  
-*If you want to pin your bot only for champions, early adopters and/or testers, create your own setup policy [Docs link](https://docs.microsoft.com/en-us/microsoftteams/teams-app-setup-policies).*
+*If you want to pin your bot only for champions, early adopters and/or testers, create your own setup policy: [Docs link](https://docs.microsoft.com/en-us/microsoftteams/teams-app-setup-policies).*
   
 **Final results** for you and all your teammates in Teams if you follow this approach:  
 Fun fact: Dark Mode – less white light in your eyes. Can be changed under your profile settings in Teams 😎.  
@@ -225,6 +225,16 @@ The Teams Administrator or Global Admin can make it happen in the Teams Admin Ce
     💡This choice is independent of allowing "third-party apps”, so you don't have to turn it on/off if it goes against internal regulations! 
   
     [[/images/Guide5.3.jpg]]  
+    Unconfirmed rumor: Gandalf 🧙‍♂‍ and another wise app wizard 🧙‍♀️ once said:
+    *"Teams with third-party apps expands the possibilities of Teams to infinity and beyond.*  
+    *Just imagine your phone with or without access to an app store..."*
+
+      
+2.	**Time to upload your Teams app with Timon** (your bot) in the **Teams Admin Center**.   
+    Select **Manage apps** to upload. 
+      
+    **Select a file** and browse to the location where you saved the Teams Manifest (Teams app) from [step 4](Deployment-Guide#connect-timon-your-bot-to-a-teams-app-so-you-can-test-and-share-it-in-teams). *If you’re lazy like me, it’s probably in your Downloads folder* 😉
+
 
 
 

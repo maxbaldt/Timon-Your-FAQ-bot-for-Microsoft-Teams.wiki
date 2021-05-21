@@ -275,7 +275,7 @@ The Teams Administrator or Global Admin can make it happen in the Teams Admin Ce
 5.	The finale🎉! 
     Teams apps -> Setup policies -> Global (org-wide) -> Add apps -> Save
     [[/images/Guide5.9.jpg]]  
-    YAY🥳🐱‍🏍! Soon it’ll look like the image at the top of step 5 for all! #BePatient
+    YAY🥳🐱‍🏍! Soon it’ll look like the image at the top of [step 5](Deployment-Guide#pin-timon-to-the-left-rail-in-teams-for-everyone) for all! #BePatient
       
       🚀🚀🚀🚀🧑‍🚀👩‍🚀👨‍🚀🚀🚀🚀🚀
         Mission Accomplished  

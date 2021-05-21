@@ -30,7 +30,7 @@ A common mistake when exporting is to forget about including any "connection ref
     [[/images/A1.3.jpg]]  
 Add all available connection references. That's it! Now you can export your Timon for others to import in other tenants.    
     [[/images/A1.4.jpg]]  
-Now just ***Export**📦 to get a zip-file 🎁 with all your hard work!  
+Now just **Export**📦 to get a zip-file 🎁 with all your hard work!  
   
 [[/images/A1.5.jpg]]  
   

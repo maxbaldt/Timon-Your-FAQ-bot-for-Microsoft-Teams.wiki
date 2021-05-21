@@ -171,3 +171,25 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
 
 
 6.	Well done getting this far! (Impressive, you completed step 5 just by reading it!)  
+
+  
+7.	Click **Bots** -> **Set up** to connect your Bot ID to the Teams App.
+    [[/images/Guide4.4.jpg]]  
+    *Did you notice the black theme switch? Gotta, keep you awake* 💡*. So close now!*
+  
+8.	Existing bot -> Connect to a different bot id -> Paste your ID -> Scope: Personal -> **SAVE**
+    [[/images/Guide4.5.jpg]]  
+
+  
+     [[/images/Guide4.6.jpg]]  
+     Nicely done! Timon is connected to your shiny new Teams app 🌟
+
+
+9.	**App ID** - Confirm this ID: **10645ad9-6d4f-46ae-9e2a-2ab1c5fe8421**
+    **Note:** DO NOT CLICK THE GENERATE BUTTON! Also note, that you should use different IDs per language. See [here](App-ID-guide)
+      
+      
+    *Please note: If your org is deploying multiple Timons in different languages, you need to change your App ID for the other ones. Just change the last digit to 2 and then 3 etc. for each Timon in another language. Why? All Teams App IDs in a tenant must be unique to avoid issues.*
+     [[/images/Guide4.7.jpg]]  
+
+

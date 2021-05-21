@@ -185,11 +185,46 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
      Nicely done! Timon is connected to your shiny new Teams app 🌟
 
 
-9.	**App ID** - Confirm this ID: **10645ad9-6d4f-46ae-9e2a-2ab1c5fe8421**
-    **Note:** DO NOT CLICK THE GENERATE BUTTON! Also note, that you should use different IDs per language. See [here](App-ID-guide)
+9.	**App ID** - Confirm this ID: **10645ad9-6d4f-46ae-9e2a-2ab1c5fe8421**  
+    **Note:** DO NOT CLICK THE GENERATE BUTTON! Also note, that you should use different IDs per language. See [App-ID](App-ID-guide).
       
       
     *Please note: If your org is deploying multiple Timons in different languages, you need to change your App ID for the other ones. Just change the last digit to 2 and then 3 etc. for each Timon in another language. Why? All Teams App IDs in a tenant must be unique to avoid issues.*
      [[/images/Guide4.7.jpg]]  
+     💡Optional: Change the Developer name from “Your Organization” to something more appropriate/fun cool/catchy and edit the description if you like.
+  
+  
+10.	Download your new Timon Teams app. Go to **Test and distribute** -> **Download**
+     [[/images/Guide4.8.jpg]]  
+       
+    You now have a custom app with your Timon!  
+    This means you can pin Timon in the Teams menu for users! It might take some time for new custom apps to be available for pinning, but maybe you’re special 😉?  
+  
+    Wanna find out? Onwards to the final step!
+  
+    
+## Pin Timon to the left rail in Teams, for everyone! ##
+  
+*NOTE: To be able to pin a newly uploaded "Custom app", you may need to be patient for about **24-48h** before it becomes possible in your tenant. You can try right away but may face an error message, indicating you can’t save the setup policy right now. You don't have to contact support. **Simply try again within 24-48h**.*  
+*If you want to pin your bot only for champions, early adopters and/or testers, create your own setup policy [Docs link](https://docs.microsoft.com/en-us/microsoftteams/teams-app-setup-policies).*
+  
+**Final results** for you and all your teammates in Teams if you follow this approach:  
+Fun fact: Dark Mode – less white light in your eyes. Can be changed under your profile settings in Teams 😎.  
+Also, if you use the Adoption Hub or another home app you can pin that one instead. You’re the boss.  
+     [[/images/Guide5.1.jpg]]  
+  
+**Who and how do you fix it?** 
+The Teams Administrator or Global Admin can make it happen in the Teams Admin Center 🎯
+
+1.  [Go to the Team Admin Center and select Teams Apps -> Manage Apps](https://admin.teams.microsoft.com/policies/manage-apps)  
+    Start by clicking the "Org-wide app settings"-button to allow your own custom apps (which Timon is an example of).  
+     [[/images/Guide5.2.jpg]]  
+       
+    Here you can enable or double-check that "Custom Apps" is allowed.  
+  
+    💡This choice is independent of allowing "third-party apps”, so you don't have to turn it on/off if it goes against internal regulations! 
+  
+    [[/images/Guide5.3.jpg]]  
+
 
 

@@ -34,7 +34,7 @@ Now just **Export**📦 to get a zip-file 🎁 with all your hard work!
   
 [[/images/A1.5.jpg]]  
   
-**Jedi update May 4th, 2021:** 
+**Jedi update May 4th, 2021:**  
 This (import/export) can now also be done in the Power Apps Teams app straight in Teams!
 It's similar but easier. Try it. You’ll get it. 
 

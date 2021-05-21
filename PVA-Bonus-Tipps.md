@@ -26,7 +26,7 @@ Unmanaged = solution can be imported to any tenant. Just like Timon. Now hit **C
 
 **Avoid common mistakes when exporting!**  
   
-A common mistake when exporting is to forget about including any "connection references" the bot has (like Teams and Office 365 for Timon). _If_ you have connections, these _must be_ included in your Power Apps solution!  
+A common mistake when exporting is to forget about including any "connection references" the bot has (like Teams and Office 365 for Timon). __If__ you have connections, these __must be__ included in your Power Apps solution!  
     [[/images/A1.3.jpg]]  
 Add all available connection references. That's it! Now you can export your Timon for others to import in other tenants.    
     [[/images/A1.4.jpg]]  

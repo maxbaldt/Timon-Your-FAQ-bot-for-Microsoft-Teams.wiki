@@ -234,6 +234,59 @@ The Teams Administrator or Global Admin can make it happen in the Teams Admin Ce
     Select **Manage apps** to upload. 
       
     **Select a file** and browse to the location where you saved the Teams Manifest (Teams app) from [step 4](Deployment-Guide#connect-timon-your-bot-to-a-teams-app-so-you-can-test-and-share-it-in-teams). *If you’re lazy like me, it’s probably in your Downloads folder* 😉
+    [[/images/Guide5.4.jpg]]  
+      
+3.	Search the list to see Timon if you have/see multiple apps:
+    [[/images/Guide5.5.jpg]]  
+    Soon (a few minutes), Timon shows under "Apps" in Teams under its own heading:   
+      
+    "Built for *Your Organization Name*"
+    [[/images/Guide5.6.jpg]]  
+      
+    If you click Built for Contoso (your org name), users reach your own _internal_ Teams app store. 
+      
+    [[/images/Guide5.7.jpg]]    
+      
+4.	So far, so good. **BUT YOU CAN DO MUCH BETTER!**  
+    (Sorry for screaming, got too excited 😇).
+      
+    **Now***, let's pin Timon to the menu for ALL colleagues automagically 👍  
+    Then users actually find it and can get those answers.  
+    (The whole point of this, remember?)
+      
+    For more on this, you can reference the official documentation for pinning apps here:  
+    [Manage app setup policies in Microsoft Teams](https://docs.microsoft.com/en-us/microsoftteams/teams-app-setup-policies)  
+      
+    **NOTE*: To be able to pin a newly uploaded "Custom app", you may need to be patient for about 24-48h before it becomes possible in your tenant. You can try right away but may face an error message, indicating you can’t save the setup policy right now. You _don't_ have to contact support. Simply try again within 24-48h. If you want to pin your bot only for some, create your own setup policy ([Docs link](https://docs.microsoft.com/en-us/microsoftteams/teams-app-setup-policies)).  
+      
+    [[/images/Guide5.8.jpg]]    
+      
+    Just a tiny but mighty step left. I know. It’s a strange feeling. It’s happening.  
+      
+    Consider these two pro tips and you’re good to go.  
+      
+    #1💡 **You can/should alter the bot’s greeting to suit your needs.** 💡  
+    Why? Because when a Teams PVA bot is deployed for the first time, the user gets the greeting message from the bot. Be smart and use this to inform about the premiere. After the launch you can change back to a more everyday greeting.  
+      
+    #2💡 **Large scale deployment (+10 000 users)** 💡  
+    We strongly recommend removing the waving gif Timon’s greeting.  Because this is currently a flow, you might hit a limit with massive amounts of concurrent runs.  
+      
+  
+5.	The finale🎉! 
+    Teams apps -> Setup policies -> Global (org-wide) -> Add apps -> Save
+    [[/images/Guide5.9.jpg]]  
+    YAY🥳🐱‍🏍! Soon it’ll look like the image at the top of step 5 for all! #BePatient
+      
+      🚀🚀🚀🚀🧑‍🚀👩‍🚀👨‍🚀🚀🚀🚀🚀
+        Mission Accomplished  
+      
+    Did you come all this way and it won’t work? Seriously? 
+See if you missed something, go through the steps again. 
+
+# Otherwise: Congratulations😀🚀👍! #
+Note that most links in Timon's replies are so called "evergreen". They point to official Microsoft support articles and/or Microsoft Docs. These are kept up to date by Microsoft. Even if you decided not to maintain or develop your Timon, the links will still carry users to up-to-date information. This guide only covers the bot Timon, who can now answer user questions about Teams in Teams (thanks to "PVA")! 
+
+❗ *Note that this is not an officially supported template. All work is provided "as is" with the hope of joy and appreciation of the recipient. _The Timon template comes without any support or warranties._ Several reasons may result in you not being able to fully complete this guide; You may lack rights to create chat bots; your admin may have made settings that prevent the above, etc. **This guide covers only** [Power Virtual Agents app in Teams](https://docs.microsoft.com/en-us/power-virtual-agents/teams/fundamentals-what-is-power-virtual-agents-teams), which is included in most M365-licenses (see Appendix 4). Needs to be enabled in Teams admin center. This is not to be confused with the [Power Virtual Agents web app](https://docs.microsoft.com/en-us/power-virtual-agents/fundamentals-what-is-power-virtual-agents-portal) (a paid standalone license is required for your organization) where you need to be assigned the ability to use Power Virtual Agents through the Microsoft 365 admin center. [Read more about the differences here.](https://docs.microsoft.com/en-us/power-virtual-agents/requirements-licensing-subscriptions) This work is being done with❤ as well as the hope that it will help you and others further, resulting in many saved working days❗*
 
 
 

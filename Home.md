@@ -3,7 +3,7 @@
 ###### 💡  Use the Table of Contents section in the sidebar to navigate the wiki ➡️
 
 ## 🚀Update November 2023: Check out new AI Capabilites!!!🧑‍🚀
- ### [AI UPDATE 2023](Ai)
+ #### [AI UPDATE 2023](Ai)
 
 ### About Timon
 

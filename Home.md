@@ -7,7 +7,7 @@
  **Timon** was born in 2021. Inspired by [_aka.ms/AdoptBot_](https://aka.ms/adoptbot)
 
 🐱‍👤 Created by Erik Olsson [_eriko@microsoft.com_](mailto:eriko@microsoft.com) – Global Teams Ranger 🐱‍👤  
-🐱‍👤 Supported by Max Baldt [_mabaldt@microsoft.com_](mailto:mabaldt@microsoft.com) – Modern Work Cloud Solution Architect 🐱‍👤
+🐱‍👤 Supported by Max Baldt [_mabaldt@microsoft.com_](mailto:mabaldt@microsoft.com) – Modern Work Cloud Solution Architect 🐱‍👤  
 🐱‍👤 and Patricia Zemer – a former Microsoft Cloud Solution Architect 🐱‍👤 
 
 **# Meet Timon**

@@ -9,6 +9,7 @@
 
 ### Deployment Appendix
 * [[Update Timon's knowledge|Timon's-Knowledge]]
+* [[Ai-fy your Timon|Ai]]
 * [[How to edit, create and design answers|How-to-edit,-create-and-design-answers]]
 * [[Change default behavior when not understanding the user's intent|Change-Timon's-default-behavior-when-not-understanding-the-user's-intent]]
 * [[PVA Bonus Tips|PVA-Bonus-Tips]]

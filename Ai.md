@@ -6,7 +6,7 @@ Your friendly little "M365, Teams and beyond " Copilot, Timon, is getting an AI-
 
 First of all, you need to know about the current state in November 2023.
 Basically, there are two options to Ai-ify your Timon Instance:
-# Option 1 - Timon AI Hybrid -  Using your private Azure OpenAI service in your tenant (Multiple languages available)
+## Option 1 - Timon AI Hybrid -  Using your private Azure OpenAI service in your tenant (Multiple languages available)
 
 $200/month + $3.5/1000 responses*
 
@@ -18,7 +18,7 @@ $200/month + $3.5/1000 responses*
 -   Azure subscription and Azure OpenAI service needed for AI to run in your own tenant
 -   Knowledge is vast = Azure OpenAI GPT model can handle any topic. Like ChatGPT, knowledge is limited to training set of September 2021
 
-# Option 2 - Timon AI Only - (US region and English only)
+## Option 2 - Timon AI Only - (US region and English only)
 
 $200/month*
 
@@ -31,7 +31,7 @@ $200/month*
 
 *Both options will include 25 000 message capacity per tenant/month [Details here]
 
-## Option 1) Copilot Studio -> Conversational Boosting
+### Option 1) Copilot Studio -> Conversational Boosting
 Using the latest GPT Models of Azure OpenAI Services Timon can stay up to date with it's knowledge. Usually a GPT model is trained up to a specific date in time and therefore wouldn't know about anything past that date. With the Conversational Boost feature in Power Virtual Agents we can circumvent this limitation by providing the links to the M365 Documentation in the Bot-Config. The Bot will then 'crawl' the documentation and stay up-to-date with it's data.
 
 Currently this feature is limited to your bot copilot being in English and hosted in the United States:
@@ -52,5 +52,5 @@ Ok, ok - noted! BUT HOW?
 
 We got you covered -> just follow the Link: [link to awesome documentation]
 
-## Option 2 - Add Azure OpenAI topic to Timon
+### Option 2 - Add Azure OpenAI topic to Timon
 

@@ -17,7 +17,8 @@ Timon [Team on] and Tima [Teama] are AdoptBots for Microsoft Teams.
 * They each answer +100 common user questions about... Teams! 😉  
 * They import into your Power Virtual Agents Teams app (If you follow the guide).  
 * They help users send questions/feedback to your internal experts.  
-* And by doing all that, they can save you time and money while users learn Teams. 
+* And by doing all that, they can save you time and money while users learn Teams.
+* New in 2023: By adding AI features, you can extend Timon to be a Copilot!🧑‍🚀See:[AI-fy your Timon](Ai.md)
 
 [[/images/TimonHiWhite.jpg|Timon (Global), Tima (Swedish)]]
 

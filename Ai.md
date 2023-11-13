@@ -50,7 +50,10 @@ We have implemented mitigations to prevent the model from using its training cor
 
 Ok, ok - noted! BUT HOW?
 
-We got you covered -> just follow the Link: [link to awesome documentation]
+We got you covered -> just follow the Link: [Copilot Studio](CopilotStudio)
 
 ### Option 2 - Add Azure OpenAI topic to Timon
 
+[Short Description of Azure OpenAI and it's benefits missing]
+
+We got you covered -> just follow the Link: [Add your Azure OpenAI Instance](AzureOpenai)

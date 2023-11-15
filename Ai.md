@@ -1,6 +1,6 @@
 # IGNITE UPDATE NOVEMBER 2023
 
-🚀🚀🚀  In connection to the Copilot Studio Announcement at Ignite 2023 [https://www.microsoft.com/en-us/microsoft-365/blog/2023/11/15/announcing-microsoft-copilot-studio-customize-copilot-for-microsoft-365-and-build-your-own-standalone-copilots/] we have VERY exciting news for Timon! 🚀🚀🚀
+🚀🚀🚀  In connection to the [Copilot Studio Announcement at Ignite 2023](https://www.microsoft.com/en-us/microsoft-365/blog/2023/11/15/announcing-microsoft-copilot-studio-customize-copilot-for-microsoft-365-and-build-your-own-standalone-copilots/) we have VERY exciting news for Timon! 🚀🚀🚀
 
 Your friendly little "M365, Teams and beyond " Copilot, Timon, is getting an AI-boost!
 

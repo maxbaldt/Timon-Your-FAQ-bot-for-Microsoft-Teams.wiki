@@ -43,6 +43,9 @@ Now you've made it to Azure OpenAI Studio ☁️ !!!
 
   [[/images/AI/AzAIStudio_CreateDeployment.png]]
 
+Choose one of the GPT models, in our Example GPT-3.5 is the latest (If you have 4.x, use it!)
+Give it a name - TimonAI might be a good fit!
+
   [[/images/AI/AzAIStudio_DeploymentProps.png]]
 
 7.  Ok, now, since we have the deployment, let's open it in the Playground - from there we will fetch some data! Get a pen and a sheet of paper to note some things!

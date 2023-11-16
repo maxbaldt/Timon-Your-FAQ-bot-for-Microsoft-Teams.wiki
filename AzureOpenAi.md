@@ -23,7 +23,7 @@ To create an Azure OpenAI Instance you will need:
 
 3. Hit Next, Next, Create:
 
-  [[/images/AI/AzureAINetwork.png]]
+  [[/images/AI/AzureAIServiceNetwork.png]]
 
   [[/images/AI/AzureAIServiceTags.png]]
 

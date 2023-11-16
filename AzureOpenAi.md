@@ -27,7 +27,7 @@ To create an Azure OpenAI Instance you will need:
 
   [[/images/AI/AzureAIServiceTags.png]]
 
-  [[/images/AI/AzureAIcreatefinal.png]]
+  [[/images/AI/AzureAIServicecreatefinal.png]]
 
 4. After successful deployment Go To Resource:
 
@@ -43,19 +43,19 @@ Now you've made it to Azure OpenAI Studio ☁️ !!!
 
   [[/images/AI/AzAIStudio_CreateDeployment.png]]
 
-    [[/images/AI/AzAIStudio_DeploymentProps.png]]
+  [[/images/AI/AzAIStudio_DeploymentProps.png]]
 
 7.  Ok, now, since we have the deployment, let's open it in the Playground - from there we will fetch some data! Get a pen and a sheet of paper to note some things!
 
-  [[/images/AI/AzAIStudio_OpeninPlayground.png]]
+  [[/images/AI/AzAiStudio_OpeninPlayground.png]]
 
 8. Click View Code in the Playground:
 
-  [[/images/AI/AzAIStudio_PG_viewcode.png]]
+  [[/images/AI/AzAiStudio_PG_viewcode.png]]
 
   !! Now note the Endpoint and the Key displayed underneath the code. Store it somewhere, so we can use it later. (Loop, OneNote, Notepad, whatever...)
 
-9. Now open the (Copilot Studio)[https://web.powerva.microsoft.com/].
+9. Now open the [Copilot Studio](https://web.powerva.microsoft.com/).
 
 10. Make sure, you're in the right Environment:
 
@@ -75,7 +75,7 @@ Now you've made it to Azure OpenAI Studio ☁️ !!!
 
 14. Now find the Step: "Initialize variable API Key" and enter your API Key you noted in Step 8.
 
-  [[/images/AI/Flow_addAPIKEY.png]]
+  [[/images/AI/Flow_AddAPIKEY.png]]
 
 15. Finally, add the URI to your Azure OpenAI Resource you noted in Step 8 to the Step 'HTTPPost' in the Flow (you can just replace the hostname, as marked in the screenshot)
 
@@ -87,6 +87,6 @@ Now you've made it to Azure OpenAI Studio ☁️ !!!
 
 17. Go back to your Copilot Studio (a Tab should still be open) and Publish your Copilot:
 
-  [[/images/AI/FCopilotStudio_publish.png]]
+  [[/images/AI/CopilotStudio_publish.png]]
 
 18. CONGRATIULATIONS! YOU NOW ENABLED THE AI INTEGRATION WITH TIMON!!!!

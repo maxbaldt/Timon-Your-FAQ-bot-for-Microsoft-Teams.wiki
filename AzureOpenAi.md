@@ -67,7 +67,7 @@ Now you've made it to Azure OpenAI Studio ☁️ !!!
 
 12. and Open the AI Flow in the topic:
 
-  [[/images/AI/CopilotStudio_Flowfromtopic.png]]
+  [[/images/AI/CopilotStudio_FlowfromTopic.png]]
 
 13. Edit the flow:
 

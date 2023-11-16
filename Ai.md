@@ -31,10 +31,21 @@ $200/month*
 
 *Both options will include 25 000 message capacity per tenant/month [Details here]
 
-### Option 1) Copilot Studio -> Conversational Boosting
-Using the latest GPT Models of Azure OpenAI Services Timon can stay up to date with it's knowledge. Usually a GPT model is trained up to a specific date in time and therefore wouldn't know about anything past that date. With the Conversational Boost feature in Power Virtual Agents we can circumvent this limitation by providing the links to the M365 Documentation in the Bot-Config. The Bot will then 'crawl' the documentation and stay up-to-date with it's data.
 
-Currently this feature is limited to your bot copilot being in English and hosted in the United States:
+### Option 1 - Add Azure OpenAI topic to Timon
+
+Adding Azure OpenAI Services gives Timon the possibility to use a LLM (Large Language Model) and it's training data to provide answers in cases where normally Timon wouldn't have a answer.
+
+The cool thing about Azure OpenAI in direct coparision to ChatGPT, for example: Azure OpenAI runs in your Subscription, the data / prompts will never leave the bounadaries of your Microsoft environment. Additionally it lets your user's indirectly use a LLM and that might bring a lot of fun! Instead of user's asking ChatGPT and data possibiliy leaving the corporates boundaries, your users can trust Timon with their query 🤖✅ All data will stay in your environment hosted on Azure.
+
+Curious?
+
+We got you covered -> just follow the Link: [Add your Azure OpenAI Instance](AzureOpenai)
+
+### Option 2) Copilot Studio -> Conversational Boosting
+Using the latest GPT Models of Azure OpenAI Services Timon can stay up to date with it's knowledge. Usually a GPT model is trained up to a specific date in time and therefore wouldn't know about anything past that date. With the Conversational Boost feature in Copilots we can circumvent this limitation by providing the links to the M365 Documentation in the Copilot Config. The Copilot will then 'crawl' the documentation and stay up-to-date with it's data.
+
+Currently this feature is limited to your bot copilot being in English and hosted in the United States.
 
 Ok, that's a pity for many of our global customers outside the US currently, but what else? Let's see what the PVA documentation has for us...:
 
@@ -51,9 +62,3 @@ We have implemented mitigations to prevent the model from using its training cor
 Ok, ok - noted! BUT HOW?
 
 We got you covered -> just follow the Link: [Copilot Studio](CopilotStudio)
-
-### Option 2 - Add Azure OpenAI topic to Timon
-
-[Short Description of Azure OpenAI and it's benefits missing]
-
-We got you covered -> just follow the Link: [Add your Azure OpenAI Instance](AzureOpenai)

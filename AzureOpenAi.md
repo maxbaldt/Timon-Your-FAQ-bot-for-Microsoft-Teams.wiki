@@ -11,7 +11,7 @@ To create an Azure OpenAI Instance you will need:
 
  ### Create Azure OpenAI Deployment
 
- 1. Go to portal.azure.com and search for Azure OpenAI:
+ 1. Go to [portal.azure.com](https://portal.azure.com) and search for Azure OpenAI:
 
  [[/images/AI/SearchAzureOpenAI.png]]  
 

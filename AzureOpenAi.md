@@ -1,6 +1,6 @@
 How to add an Azure OpenAi Deployment to Timon 🚀
 
-### Requirements
+## Requirements
 To create an Azure OpenAI Instance you will need:
  - Access to Azure OpenAI
  - A Subscription in Microsoft Azure

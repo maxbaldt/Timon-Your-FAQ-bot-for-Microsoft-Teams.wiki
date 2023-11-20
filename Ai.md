@@ -22,16 +22,17 @@ $200/month + $3.5/1000 responses*
 
 $200/month*
 
--   Timon with Microsoft Copilot Studios integrated Azure OpenAI service.
+-   Timon with Microsoft Copilot Studio integrated Azure OpenAI service.
 -   English only
 -   United States is required as a region for your copilot
 -   Data processed in US
 -   Azure subscription is optional (not required)
 -   In default configuration: Knowledge is based on your choice of data sources, not the Azure OpenAI service. (This means that evergreen  live public URL sources, internal SharePoint sites, Internal OneDrive, and more data source options are available).
 
-*Both options will include 25 000 message capacity per tenant/month [Details here]
+*Both options will include 25 000 message capacity per tenant/month [Details will follow here soon](https://www.microsoft.com)
 
-### 💡 Some more Info:
+> [!TIP]
+> Some more Info:
 
 ### Option 1 - Add Azure OpenAI topic to Timon
 

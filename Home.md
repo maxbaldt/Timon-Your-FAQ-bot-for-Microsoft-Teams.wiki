@@ -14,7 +14,7 @@
 Timon is ready to get Ai-yfied !!! See our newest capabilites here: [CLICK HERE 🤖](Ai)
 
 
-### About Timon
+## About Timon
 
  **Timon** was born in 2021. Inspired by [_aka.ms/AdoptBot_](https://aka.ms/adoptbot)
 

@@ -3,7 +3,16 @@
 ###### 💡  Use the Table of Contents section in the sidebar to navigate the wiki ➡️
 
 ## 🚀Update November 2023: Check out the new AI capabilites!!!🧑‍🚀
- #### [🤖 AI UPDATE 2023 - CLICK HERE 🤖](Ai)
+ #### 🤖 AI UPDATE 2023 
+ 
+ Copilot Studio is here!!! 
+
+ {% include youtube.html id="WVn57PXoFPE" %}
+  
+ 
+[ CLICK HERE 🤖](Ai)
+
+
 
 ### About Timon
 
@@ -24,6 +33,3 @@ Timon [Team on] and Tima [Teama] are AdoptBots for Microsoft Teams.
 * New in 2023: By adding AI features, you can extend Timon to be a *true* Copilot!🧑‍🚀See: [AI-fy your Timon](Ai)
 
 [[/images/TimonHiWhite.jpg|Timon (Global), Tima (Swedish)]]
-
-
-

@@ -8,6 +8,8 @@
  Copilot Studio is here!!! 
 
 
+ We’re excited to announce that Timon, the adoption bot for Microsoft Teams and Microsoft 365, has been upgraded with generative AI capabilities. With this new feature, Timon can now understand natural language and generate responses that are tailored to the user’s needs. This milestone moves Timon to the next level; from being a chat bot to the whole new experience of Microsoft's Copilot. 
+
 [![Copilot Studio Announcement](https://img.youtube.com/vi/WVn57PXoFPE/0.jpg)](https://www.youtube.com/watch?v=WVn57PXoFPE "See it on YouTube!")
 
 Timon is ready to get Ai-yfied !!! See our newest capabilites here:[ CLICK HERE 🤖](Ai)

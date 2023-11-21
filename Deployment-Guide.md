@@ -98,6 +98,9 @@ You can do this by either clicking one of the flags/links above, **OR** by going
     Gotta love those random import times. Life would be so predictable otherwise, right? 😉  
 
 ### Fix your flows. Linking two flows to channels in Teams.
+
+> [!IMPORTANT]
+> If you are deploying the AI-only Version of Timon, you can skip this part and jump the next section "Publish to the Team Environment".
   
 1.	Refresh the page once the solution has imported successfully. 
     (**Solutions** 🡒 Open **“Common Data Services Default Solution”**)  

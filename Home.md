@@ -8,7 +8,7 @@
  Copilot Studio is here!!! 
 
 
-[![Copilot Studio Announcement](https://img.youtube.com/vi/WVn57PXoFPE/0.jpg)](https://www.youtube.com/watch?v=WVn57PXoFPE)
+[![Copilot Studio Announcement](https://img.youtube.com/vi/WVn57PXoFPE/0.jpg)](https://www.youtube.com/watch?v=WVn57PXoFPE "See it on YouTube!")
 
 Timon is ready to get Ai-yfied !!! See our newest capabilites here:[ CLICK HERE 🤖](Ai)
 

@@ -7,10 +7,10 @@
  
  Copilot Studio is here!!! 
 
- {% include youtube.html id="WVn57PXoFPE" %}
-  
- 
-[ CLICK HERE 🤖](Ai)
+
+[![Copilot Studio Announcement](https://img.youtube.com/vi/Vn57PXoFPE/0.jpg)](https://www.youtube.com/watch?v=Vn57PXoFPE)
+
+Timon is ready to get Ai-yfied !!! See our newest capabilites here:[ CLICK HERE 🤖](Ai)
 
 
 
